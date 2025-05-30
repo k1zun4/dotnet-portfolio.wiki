@@ -66,7 +66,7 @@ if (isLoggedIn)
 ### ❌ Лошо:
 ```csharp
 if (x == 1) DoSomething();  
-
+```
 ### ✅ Добро:
 ```csharp
 const int ACTIVE_STATUS = 1;
@@ -74,3 +74,4 @@ if (status == ACTIVE_STATUS)
 {
     ActivateFeature();
 }
+```
