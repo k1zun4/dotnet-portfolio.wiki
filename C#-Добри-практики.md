@@ -34,7 +34,7 @@ if (isLoggedIn)
 {
     ShowDashboard();
 }
-
+return;
 ---
 
 ## 🧱 SOLID принципи
