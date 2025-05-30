@@ -5,7 +5,7 @@
 
 ---
 
-## 🏷️ Конвенции за именуване
+### 🏷️ Конвенции за именуване
 
 **Променливи**  
 - Използвайте `camelCase` → `totalSum`, `userAge`
@@ -22,7 +22,7 @@
 
 ---
 
-## 🎨 Форматиране на код
+### 🎨 Форматиране на код
 
 - Отстъп: 4 интервала или табулация
 - Скоби `{}`: поставяй на нов ред след условие/метод
@@ -37,7 +37,7 @@ if (isLoggedIn)
 ```
 ---
 
-## 🧱 SOLID принципи
+### 🧱 SOLID принципи
 
 **S – Single Responsibility Principle**  
 Всеки клас трябва да има само една отговорност.
@@ -56,7 +56,7 @@ if (isLoggedIn)
 
 ---
 
-## 🧼 Примери за чист код
+### 🧼 Примери за чист код
 
 ✅ Ясни и описателни имена  
 ✅ Разделяне на логиката на малки методи  
@@ -78,7 +78,7 @@ if (status == ACTIVE_STATUS)
 
 ---
 
-## ⚠️ **Чести грешки и как да ги избегнем**
+### ⚠️ **Чести грешки и как да ги избегнем**
 
 🚫 Липса на проверка за `null`  
 🚫 Използване на `==` за сравнение на `string`  
@@ -90,3 +90,11 @@ if (status == ACTIVE_STATUS)
 - Проверявай входа на методи за `null`  
 - Разделяй кода на логически части  
 - Използвай `try-catch` внимателно и целенасочено  
+
+---
+
+### 📚 **Полезни ресурси**
+
+- [Microsoft C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)  
+- *Clean Code: A Handbook of Agile Software Craftsmanship* – Robert C. Martin  
+- [SOLID Principles in C# – DotNetCurry](https://www.dotnetcurry.com/csharp/1493/solid-principles-csharp)  
